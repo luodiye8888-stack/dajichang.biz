@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="大机场官方网站封面图">
+  <rect width="1200" height="630" fill="#F3F3EF"/>
+  <rect x="48" y="48" width="1104" height="534" rx="4" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+  <rect x="48" y="48" width="1104" height="96" fill="#141414"/>
+  <rect x="88" y="74" width="44" height="44" rx="3" fill="#F4C414"/>
+  <text x="110" y="104" font-family="sans-serif" font-size="24" font-weight="900" fill="#141414" text-anchor="middle">大</text>
+  <text x="152" y="106" font-family="sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">大机场 · 航空级跨境专线加速枢纽</text>
+  <rect x="88" y="196" width="220" height="44" rx="3" fill="#F4C414" stroke="#141414" stroke-width="2"/>
+  <text x="198" y="225" font-family="sans-serif" font-size="20" font-weight="800" fill="#141414" text-anchor="middle">01号国际航站楼</text>
+  <text x="88" y="320" font-family="sans-serif" font-size="56" font-weight="900" fill="#141414">全球高速专线直达，极速秒开不掉线</text>
+  <text x="88" y="388" font-family="sans-serif" font-size="26" fill="#4A4A46">覆盖 36 个国家与地区节点 · 全平台一键客户端 · 流媒体与人工智能全面支持</text>
+  <rect x="88" y="454" width="280" height="68" rx="3" fill="#FAFAF7" stroke="#141414" stroke-width="2"/>
+  <text x="228" y="497" font-family="monospace" font-size="24" font-weight="800" fill="#007A5E" text-anchor="middle">99.98% 全年在线</text>
+  <rect x="394" y="454" width="280" height="68" rx="3" fill="#FAFAF7" stroke="#141414" stroke-width="2"/>
+  <text x="534" y="497" font-family="monospace" font-size="24" font-weight="800" fill="#141414" text-anchor="middle">新人 8 折 20 元起</text>
+  <rect x="700" y="454" width="320" height="68" rx="3" fill="#F4C414" stroke="#141414" stroke-width="2"/>
+  <text x="860" y="497" font-family="sans-serif" font-size="24" font-weight="900" fill="#141414" text-anchor="middle">官方站点 · 全天护航</text>
+</svg>
